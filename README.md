@@ -37,7 +37,9 @@
 
 ### Installation
 ```bash
-git clone https://github.com/your-org/orca.git
+git clone [https://github.com/your-org/orca.git](https://github.com/your-org/orca.git)
+cd orca
+pip install -e .
 ```
 
 ### 📁 Project Structure
